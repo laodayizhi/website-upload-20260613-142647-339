@@ -1,0 +1,22 @@
+{
+    "parsed_movies": 2000,
+    "movie_detail_pages": 2000,
+    "category_pages": 10,
+    "html_pages": 2014,
+    "category_movie_cards": 2000,
+    "baidu_missing": [],
+    "image_files_in_zip_source": [],
+    "player_pages": 2000,
+    "category_distribution": {
+        "juqing-jilu": 200,
+        "oumei-yingku": 199,
+        "juji-zhuiju": 199,
+        "dianying-jingxuan": 201,
+        "dongzuo-maoxian": 200,
+        "xuanyi-jingsong": 199,
+        "guochan-rebo": 201,
+        "kehuan-qihuan": 200,
+        "rihan-jingxuan": 200,
+        "aiqing-xiju": 201
+    }
+}
